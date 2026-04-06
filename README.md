@@ -1,0 +1,2 @@
+# drkos
+configuracion entorno 
